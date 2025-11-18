@@ -1,0 +1,22 @@
+project:
+  type: website
+
+website:
+  title: "Accounting Society"
+  navbar:
+    right:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About 
+      - href: Sharif_Resume_R.pdf
+        text: Resume
+
+format:
+  html:
+    theme: morph
+    css: styles.css
+    toc: true
+
+
+

@@ -1,0 +1,20 @@
+---
+title: "Accounting Society"
+image: image/my_headshot.png
+about:
+  template: jolla
+  image-shape: round
+  image-width: 15em
+  links: 
+    - icon: linkedin
+      text: Linkedin
+      href: https://www.linkedin.com/in/sharif-islam-09345730/
+    - icon: facebook
+      text: Facebook
+      href: https://www.linkedin.com/in/sharif-islam-09345730/
+    
+    
+    
+
+---
+
